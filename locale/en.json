@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto Review model",
+    "description": "Use a dedicated provider/model for the Auto permission preset's reviewer requests."
+  }
+}

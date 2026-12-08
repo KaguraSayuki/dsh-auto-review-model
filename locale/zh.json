@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto Review 模型",
+    "description": "为 Auto 权限预设的审查请求单独指定 provider/model。"
+  }
+}
