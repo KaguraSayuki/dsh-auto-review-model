@@ -8,22 +8,30 @@
 
 ## 安装
 
-已验证 DSH 0.2.2-rc.5。使用前请启用 DSH 内置的 **Experimental Auto Review** 插件，并在对话的权限菜单选择 **Auto**。
+插件 0.3.3 适配 DSH 0.3.0-rc.4，通过 DSH 0.2.3-alpha.3 起提供的 `remote.models.catalog()` 读取模型目录。升级后原有配置继续生效。使用前请启用 DSH 内置的 **Experimental Auto Review** 插件，并在对话的权限菜单选择 **Auto**。
 
 ### DSH 桌面版（Windows、macOS）
 
-打开 **插件 → 添加插件**。如果使用添加方式菜单，选择 **安装第三方插件**。在 **包名或地址** 中粘贴以下发布包地址，点击 **安装**。DSH 会直接下载安装：
+打开 **插件 → 添加插件**。如果出现添加方式菜单，选择 **安装第三方插件**。将下方的 GitHub 地址粘贴到 **包名或地址**，点击 **安装** 即可从主分支安装。
 
 ```text
-https://github.com/KaguraSayuki/dsh-auto-review-model/releases/download/v0.3.2/dsh-auto-review-model-0.3.2.tgz
+github:KaguraSayuki/dsh-auto-review-model#main
 ```
 
-桌面 profile 由 Electron 应用管理，独立 CLI 中的 `dsh plugin --profile desktop` 会被拒绝。也可下载并解压 [GitHub Release](https://github.com/KaguraSayuki/dsh-auto-review-model/releases/tag/v0.3.2) 的源码，在同一个安装输入框中填写包含 `package.json` 的本地目录。
+桌面 profile 由 Electron 应用管理，独立 CLI 中的 `dsh plugin --profile desktop` 会被拒绝。也可[下载主分支源码](https://github.com/KaguraSayuki/dsh-auto-review-model/archive/refs/heads/main.zip)并解压，在同一个安装输入框中填写包含 `package.json` 的本地目录。
 
 ### 独立 Web profile
 
 ```sh
-dsh plugin --profile web add 'github:KaguraSayuki/dsh-auto-review-model#v0.3.2'
+dsh plugin --profile web add 'github:KaguraSayuki/dsh-auto-review-model#main'
+```
+
+### 旧版 DSH
+
+仍在使用 DSH 0.2.2-rc.5 的用户可安装 [插件 0.3.2](https://github.com/KaguraSayuki/dsh-auto-review-model/releases/tag/v0.3.2)。桌面版可将以下发布包地址粘贴到 **包名或地址**。
+
+```text
+https://github.com/KaguraSayuki/dsh-auto-review-model/releases/download/v0.3.2/dsh-auto-review-model-0.3.2.tgz
 ```
 
 ## 审查用量
